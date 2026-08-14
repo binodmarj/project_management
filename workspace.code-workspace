@@ -1,0 +1,13 @@
+{
+    "folders": [
+		{
+			"path": "../../web develpment/vscode"
+		},
+		{
+			"path": "../../web develpment/Portfolio using Claude"
+		}
+	],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "Portfolio using Claude"
+    }
+}

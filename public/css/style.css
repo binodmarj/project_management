@@ -1,0 +1,352 @@
+/*  GLOBAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #222;
+}
+
+
+/*  LINKS */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* HEADER / NAVBAR */
+
+header {
+    background: #1f2937;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    padding: 9px 14px;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+nav button {
+    border: none;
+    cursor: pointer;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    width: min(1100px, 92%);
+    margin: 40px auto;
+}
+
+main h1 {
+    margin-bottom: 20px;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+main h2 {
+    margin-bottom: 10px;
+}
+
+main p {
+    margin-bottom: 12px;
+}
+
+
+/* HOME PAGE */
+
+main section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+main section:first-child {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+
+/* BUTTONS */
+
+button,
+.button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+button:hover,
+.button:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+button:active,
+.button:active {
+    transform: translateY(0);
+}
+
+
+/* FORMS */
+
+form {
+    background: white;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 1rem;
+    background: white;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 22px;
+    width: 100%;
+}
+
+
+/* MESSAGE / STATUS */
+
+#message {
+    max-width: 650px;
+    margin: 15px auto;
+    padding: 10px;
+    border-radius: 7px;
+    text-align: center;
+    font-weight: 600;
+}
+
+
+/* PROJECT GRID */
+
+#projectList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+
+/* PROJECT CARD */
+
+.project-card,
+#projectList article {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover,
+#projectList article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.project-card h2,
+#projectList article h2 {
+    font-size: 1.35rem;
+    color: #1f2937;
+}
+
+.project-card p,
+#projectList article p {
+    color: #4b5563;
+}
+
+.project-card .button,
+#projectList article .button {
+    margin-top: auto;
+    text-align: center;
+}
+
+
+/* SEARCH AREA */
+
+#searchForm {
+    max-width: 800px;
+    display: grid;
+    grid-template-columns: 2fr 1fr auto auto;
+    gap: 10px;
+    align-items: end;
+}
+
+
+/* DASHBOARD */
+
+#welcomeMessage {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+
+/* PROJECT DETAILS */
+
+.project-details {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.project-details p {
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+
+/* This CSS supports a collapsible navbar. */
+
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 8px 12px;
+    font-size: 1.4rem;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    #searchForm {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+    }
+    /* Show hamburger button */
+    .nav-toggle {
+        display: block;
+    }
+    /* Hide navigation links initially */
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    /* Show links when JavaScript adds active */
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links a,
+    .nav-links button {
+        width: 100%;
+        text-align: left;
+    }
+}
+
+
+/* VERY SMALL SCREENS */
+
+@media (max-width: 420px) {
+    body {
+        font-size: 0.95rem;
+    }
+    main h1 {
+        font-size: 1.8rem;
+    }
+    button,
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+}

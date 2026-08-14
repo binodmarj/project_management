@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+
+    <main>
+
+        <h1 id="title"></h1>
+
+        <p id="startDate"></p>
+        <p id="endDate"></p>
+        <p id="description"></p>
+        <p id="phase"></p>
+        <p id="email"></p>
+
+    </main>
+
+    <script>
+        // Defines an asynchronous function to load and display details for a single project
+        async function loadProject() {
+
+            // Parses the query parameters from the browser's current URL (e.g., "?id=5")
+            const params = new URLSearchParams(window.location.search);
+
+            // Extracts the value of the 'id' parameter from the URL string
+            const id = params.get('id');
+
+            // Sends an HTTP GET request to fetch specific project details from the API using the extracted ID
+            const response = await fetch(`/api/projects/${id}`);
+
+            // Parses the API's JSON response body into a JavaScript object
+            const project = await response.json();
+
+            // Sets the project title inside the HTML element with id="title"
+            document.getElementById('title').textContent = project.title;
+
+            // Formats and sets the start date inside the HTML element with id="startDate"
+            document.getElementById('startDate').textContent = `Start date: ${project.start_date}`;
+
+            // Formats and sets the end date inside the HTML element with id="endDate"
+            document.getElementById('endDate').textContent = `End date: ${project.end_date}`;
+
+            // Sets the short description inside the HTML element with id="description"
+            document.getElementById('description').textContent = project.short_description;
+
+            // Formats and sets the project phase inside the HTML element with id="phase"
+            document.getElementById('phase').textContent = `Phase: ${project.phase}`;
+
+            // Formats and sets the contact email inside the HTML element with id="email"
+            document.getElementById('email').textContent = `Contact: ${project.email}`;
+        }
+
+        // Executes the function to load the project details when the script runs
+        loadProject();
+    </script>
+
+</body>
+
+</html>

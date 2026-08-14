@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Project</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/projects.html">All Projects</a>
+            <a href="/dashboard.html">My Projects</a>
+            <a href="/add-project.html">Add Project</a>
+
+            <button id="logoutButton">
+            Logout
+        </button>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <h1>Edit Project</h1>
+
+        <p id="message"></p>
+
+        <form id="editProjectForm">
+
+            <label for="title">
+            Project Title
+        </label>
+
+            <input type="text" id="title" required>
+
+
+            <label for="start_date">
+            Start Date
+        </label>
+
+            <input type="date" id="start_date" required>
+
+
+            <label for="end_date">
+            End Date
+        </label>
+
+            <input type="date" id="end_date">
+
+
+            <label for="short_description">
+            Short Description
+        </label>
+
+            <textarea id="short_description" maxlength="500" required></textarea>
+
+
+            <label for="phase">
+            Phase
+        </label>
+
+            <select id="phase" required>
+
+            <option value="design">
+                Design
+            </option>
+
+            <option value="development">
+                Development
+            </option>
+
+            <option value="testing">
+                Testing
+            </option>
+
+            <option value="deployment">
+                Deployment
+            </option>
+
+            <option value="complete">
+                Complete
+            </option>
+
+        </select>
+
+
+            <button type="submit">
+            Update Project
+        </button>
+
+        </form>
+
+    </main>
+
+
+    <script src="/js/edit-project.js"></script>
+
+</body>
+
+</html>

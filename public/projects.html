@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="with=device-width, initial-scale=1.o">
+    <title>Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Software Projects</h1>
+
+        <form id="searchForm">
+
+            <label for="searchInput">
+                 Search projects:
+            </label>
+
+            <input type="text" id="searchInput" placeholder="Enter project title or start date">
+
+            <button type="submit">
+                Search
+            </button>
+
+            <button type="button" id="clearSearch">
+                Clear
+            </button>
+
+        </form>
+
+        <div id="projectList"></div>
+    </main>
+
+    <script src="js/projects.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Project</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="/index.html">Home</a>
+
+                <a href="/projects.html">
+                    All Projects
+                </a>
+
+                <a href="/dashboard.html">
+                    My Projects
+                </a>
+
+                <a href="/add-project.html">
+                    Add Project
+                </a>
+
+                <button id="logoutButton" type="button">
+                    Logout
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Add Project</h1>
+
+        <p id="message"></p>
+
+        <form id="addProjectForm">
+
+            <label for="title">Project Title</label>
+            <input type="text" id="title" required>
+
+            <label for="start_date">Start Date</label>
+            <input type="date" id="start_date" required>
+
+            <label for="end_date">End Date</label>
+            <input type="date" id="end_date">
+
+            <label for="short_description">Short Description</label>
+            <textarea id="short_description" maxlength="500" required></textarea>
+
+            <label for="phase">Phase</label>
+
+            <select id="phase" required>
+
+            <option value="">Select phase</option>
+            <option value="design">Design</option>
+            <option value="development">Development</option>
+            <option value="testing">Testing</option>
+            <option value="deployment">Deployment</option>
+            <option value="complete">Complete</option>
+
+        </select>
+
+            <button type="submit">
+            Add Project
+        </button>
+
+        </form>
+
+    </main>
+
+    <script src="/js/add-project.js"></script>
+    <script src="/js/dashboard.js"></script>
+
+</body>
+
+</html>
